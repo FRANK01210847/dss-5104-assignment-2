@@ -12,5 +12,3 @@ venv/
 # macOS
 .DS_Store
 
-# Large dataset (exceeds GitHub 100MB file limit)
-data/porto_seguro.csv
