@@ -1,0 +1,16 @@
+Dataset,Method,rmse,mae,r2,accuracy,auc_roc,f1
+california_housing,xgboost,0.4382 ± 0.0158,0.2876 ± 0.0091,0.8592 ± 0.0074,,,
+california_housing,random_forest,0.4992 ± 0.0176,0.3314 ± 0.0090,0.8173 ± 0.0103,,,
+california_housing,linear,0.7294 ± 0.0140,0.5334 ± 0.0031,0.6100 ± 0.0115,,,
+california_housing,tabnet,0.6293 ± 0.0033,0.4301 ± 0.0017,0.7096 ± 0.0090,,,
+california_housing,ft_transformer,0.5019 ± 0.0047,0.3364 ± 0.0034,0.8154 ± 0.0009,,,
+adult,xgboost,,,,0.8726 ± 0.0008,0.9256 ± 0.0026,0.7122 ± 0.0015
+adult,random_forest,,,,0.8632 ± 0.0023,0.9137 ± 0.0039,0.6810 ± 0.0028
+adult,linear,,,,0.8221 ± 0.0017,0.8490 ± 0.0044,0.5481 ± 0.0065
+adult,tabnet,,,,0.8524 ± 0.0016,0.9039 ± 0.0026,0.6698 ± 0.0088
+adult,ft_transformer,,,,0.8584 ± 0.0014,0.9127 ± 0.0031,0.6805 ± 0.0028
+porto_seguro,xgboost,,,,0.9616 ± 0.0000,0.6057 ± 0.0131,0.0000 ± 0.0000
+porto_seguro,random_forest,,,,0.9616 ± 0.0000,0.6044 ± 0.0237,0.0000 ± 0.0000
+porto_seguro,linear,,,,0.9616 ± 0.0000,0.5986 ± 0.0094,0.0000 ± 0.0000
+porto_seguro,tabnet,,,,0.9615 ± 0.0001,0.5501 ± 0.0321,0.0000 ± 0.0000
+porto_seguro,ft_transformer,,,,0.9616 ± 0.0000,0.5919 ± 0.0116,0.0000 ± 0.0000
